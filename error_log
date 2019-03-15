@@ -1,0 +1,22 @@
+[07-Apr-2016 21:44:46 UTC] PHP Warning:  include(connection.php) [<a href='function.include'>function.include</a>]: failed to open stream: No such file or directory in /home/codegreg/public_html/masquerade_rsvp/insert-rsvp.php on line 2
+[07-Apr-2016 21:44:46 UTC] PHP Warning:  include(connection.php) [<a href='function.include'>function.include</a>]: failed to open stream: No such file or directory in /home/codegreg/public_html/masquerade_rsvp/insert-rsvp.php on line 2
+[07-Apr-2016 21:44:46 UTC] PHP Warning:  include() [<a href='function.include'>function.include</a>]: Failed opening 'connection.php' for inclusion (include_path='.:/opt/alt/php53/usr/share/pear:/opt/alt/php53/usr/share/php') in /home/codegreg/public_html/masquerade_rsvp/insert-rsvp.php on line 2
+[07-Apr-2016 21:44:46 UTC] PHP Notice:  Undefined variable: servername in /home/codegreg/public_html/masquerade_rsvp/insert-rsvp.php on line 9
+[07-Apr-2016 21:44:46 UTC] PHP Notice:  Undefined variable: username in /home/codegreg/public_html/masquerade_rsvp/insert-rsvp.php on line 9
+[07-Apr-2016 21:44:46 UTC] PHP Notice:  Undefined variable: password in /home/codegreg/public_html/masquerade_rsvp/insert-rsvp.php on line 9
+[07-Apr-2016 21:44:46 UTC] PHP Notice:  Undefined variable: dbname in /home/codegreg/public_html/masquerade_rsvp/insert-rsvp.php on line 9
+[07-Apr-2016 21:44:46 UTC] PHP Warning:  mysqli::mysqli() [<a href='mysqli.mysqli'>mysqli.mysqli</a>]: (28000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home/codegreg/public_html/masquerade_rsvp/insert-rsvp.php on line 9
+[04-Jan-2017 19:04:22 UTC] PHP Warning:  include(connection.php): failed to open stream: No such file or directory in /home/codegreg/public_html/masquerade_rsvp/sign-in.php on line 2
+[04-Jan-2017 19:04:22 UTC] PHP Warning:  include(): Failed opening 'connection.php' for inclusion (include_path='.:/opt/alt/php56/usr/share/pear:/opt/alt/php56/usr/share/php') in /home/codegreg/public_html/masquerade_rsvp/sign-in.php on line 2
+[04-Jan-2017 19:04:22 UTC] PHP Notice:  Undefined variable: servername in /home/codegreg/public_html/masquerade_rsvp/sign-in.php on line 8
+[04-Jan-2017 19:04:22 UTC] PHP Notice:  Undefined variable: username in /home/codegreg/public_html/masquerade_rsvp/sign-in.php on line 8
+[04-Jan-2017 19:04:22 UTC] PHP Notice:  Undefined variable: password in /home/codegreg/public_html/masquerade_rsvp/sign-in.php on line 8
+[04-Jan-2017 19:04:22 UTC] PHP Notice:  Undefined variable: dbname in /home/codegreg/public_html/masquerade_rsvp/sign-in.php on line 8
+[04-Jan-2017 19:04:22 UTC] PHP Warning:  mysqli::mysqli(): (28000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home/codegreg/public_html/masquerade_rsvp/sign-in.php on line 8
+[04-Jan-2017 19:04:45 UTC] PHP Warning:  include(connection.php): failed to open stream: No such file or directory in /home/codegreg/public_html/masquerade_rsvp/sign-in.php on line 2
+[04-Jan-2017 19:04:45 UTC] PHP Warning:  include(): Failed opening 'connection.php' for inclusion (include_path='.:/opt/alt/php56/usr/share/pear:/opt/alt/php56/usr/share/php') in /home/codegreg/public_html/masquerade_rsvp/sign-in.php on line 2
+[04-Jan-2017 19:04:45 UTC] PHP Notice:  Undefined variable: servername in /home/codegreg/public_html/masquerade_rsvp/sign-in.php on line 8
+[04-Jan-2017 19:04:45 UTC] PHP Notice:  Undefined variable: username in /home/codegreg/public_html/masquerade_rsvp/sign-in.php on line 8
+[04-Jan-2017 19:04:45 UTC] PHP Notice:  Undefined variable: password in /home/codegreg/public_html/masquerade_rsvp/sign-in.php on line 8
+[04-Jan-2017 19:04:45 UTC] PHP Notice:  Undefined variable: dbname in /home/codegreg/public_html/masquerade_rsvp/sign-in.php on line 8
+[04-Jan-2017 19:04:45 UTC] PHP Warning:  mysqli::mysqli(): (28000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home/codegreg/public_html/masquerade_rsvp/sign-in.php on line 8
